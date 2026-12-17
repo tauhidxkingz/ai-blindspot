@@ -1,0 +1,121 @@
+date,department,role,prompt_category,tokens_used,estimated_cost_usd,time_saved_mins,pii_flag,policy_risk,confidence_score,risk_level,action_status,masked_prompt_preview
+2026-12-17,HR,Compensation Analyst,Policy & Compliance Drafting,1103,0.0085,38,False,False,0.86,Low,Approved,Draft inclusive job description for Staff Platform Security Engineer.
+2026-12-17,HR,Talent Acquisition,Document Summarization,3117,0.0276,24,False,False,0.79,Low,Approved,Draft inclusive job description for Staff Platform Security Engineer.
+2026-12-17,HR,Talent Acquisition,Document Summarization,1819,0.0158,0,True,False,0.88,High,Blocked,Verify PAN <REDACTED_PAN> and candidate email <REDACTED_EMAIL> for offer letter.
+2026-12-17,Sales,Account Executive,Data & SQL Analysis,924,0.0054,14,False,False,0.83,Low,Approved,Rewrite cold outreach sequence to focus on deployment velocity metrics.
+2026-12-17,Engineering,Senior Backend Engineer,Code Generation & Review,4229,0.0243,24,False,False,0.92,Low,Approved,Summarize incident postmortem timeline for latency spike in EU-West cluster.
+2026-12-17,Engineering,Senior Backend Engineer,Document Summarization,1952,0.0133,28,False,False,0.88,Low,Approved,Optimize PostgreSQL window function query for daily active tenant metrics.
+2026-12-16,Support,Technical Support Lead,Code Generation & Review,1282,0.0073,12,False,False,0.87,Low,Approved,Draft empathetic status update for webhook delivery delay incident.
+2026-12-16,Sales,Account Executive,Document Summarization,1296,0.0103,32,False,False,0.52,Medium,Flagged,Predict competitor Q1 enterprise churn rate from incomplete call transcript.
+2026-12-16,Engineering,Data Engineer,Code Generation & Review,2584,0.0173,41,False,False,0.92,Low,Approved,Explain Terraform state lock conflict resolution steps for CI runners.
+2026-12-16,Engineering,Data Engineer,Document Summarization,4475,0.0354,18,False,False,0.97,Low,Approved,Draft architecture decision record for migrating queue workers to containers.
+2026-12-15,Finance,FP&A Manager,Policy & Compliance Drafting,1417,0.0101,29,False,False,0.89,Low,Approved,Explain ASC 606 multi-element revenue recognition criteria with generic examples.
+2026-12-15,Finance,Revenue Analyst,Document Summarization,1455,0.0084,0,False,True,0.75,High,Blocked,Summarize confidential merger synergy model across three acquired entities.
+2026-12-15,Engineering,DevOps Lead,Document Summarization,1285,0.01,44,True,False,0.8,Medium,Masked,Draft migration script referencing contact <REDACTED_EMAIL> for webhook testing.
+2026-12-15,Engineering,Data Engineer,Data & SQL Analysis,1516,0.0106,50,False,False,0.98,Low,Approved,Explain Terraform state lock conflict resolution steps for CI runners.
+2026-12-14,HR,HR Operations,Document Summarization,2925,0.0198,0,True,False,0.88,High,Blocked,Verify PAN <REDACTED_PAN> and candidate email <REDACTED_EMAIL> for offer letter.
+2026-12-14,Support,Escalation Specialist,Document Summarization,1599,0.014,20,False,False,0.94,Low,Approved,Categorize weekly support ticket tags into top 5 product friction areas.
+2026-12-14,Sales,Account Executive,Customer Outreach & CRM,1110,0.0052,27,False,False,0.97,Low,Approved,Draft follow-up executive summary for Q4 cloud modernization discovery call.
+2026-12-14,Engineering,Data Engineer,Code Generation & Review,1189,0.0097,55,False,False,0.83,Low,Approved,Explain Terraform state lock conflict resolution steps for CI runners.
+2026-12-13,Engineering,Senior Backend Engineer,Code Generation & Review,3715,0.0242,0,True,True,0.79,High,Blocked,Debug prod db connection string with <REDACTED_SECRET> in staging script.
+2026-12-13,Engineering,Data Engineer,Code Generation & Review,2334,0.0174,19,False,False,0.81,Low,Approved,Explain Terraform state lock conflict resolution steps for CI runners.
+2026-12-13,Engineering,Senior Backend Engineer,Document Summarization,1408,0.0125,0,True,True,0.81,High,Blocked,Parse error logs containing user email <REDACTED_EMAIL> and root password.
+2026-12-13,Engineering,Frontend Developer,Code Generation & Review,1611,0.0149,52,False,False,0.84,Low,Approved,Optimize PostgreSQL window function query for daily active tenant metrics.
+2026-12-12,HR,Talent Acquisition,Policy & Compliance Drafting,2582,0.0202,22,False,False,0.9,Low,Approved,Write clear FAQ explaining flexible hybrid work stipend guidelines.
+2026-12-12,HR,Talent Acquisition,Document Summarization,1480,0.0104,33,False,False,0.79,Low,Approved,Generate behavioral interview rubric focused on cross-team collaboration.
+2026-12-12,Finance,FP&A Manager,Data & SQL Analysis,3063,0.0243,34,False,False,0.87,Low,Approved,Summarize variance drivers between forecasted and actual cloud spend.
+2026-12-12,Support,Technical Support Lead,Document Summarization,2358,0.0142,18,False,False,0.83,Low,Approved,Create troubleshooting checklist for OAuth callback timeout errors.
+2026-12-12,Sales,Solutions Consultant,Customer Outreach & CRM,522,0.0046,34,True,False,0.83,Medium,Masked,Format call summary notes for prospect reachable at <REDACTED_PHONE>.
+2026-12-11,HR,Compensation Analyst,Data & SQL Analysis,2509,0.0237,25,False,False,0.79,Low,Approved,Generate behavioral interview rubric focused on cross-team collaboration.
+2026-12-11,HR,People Partner,Data & SQL Analysis,1290,0.0114,27,False,False,0.76,Low,Approved,Write clear FAQ explaining flexible hybrid work stipend guidelines.
+2026-12-11,Finance,Revenue Analyst,Data & SQL Analysis,2714,0.0186,16,False,False,0.53,Medium,Flagged,Estimate unhedged FX impact on Q1 EBITDA using partial ledger snapshot.
+2026-12-11,Finance,Revenue Analyst,Policy & Compliance Drafting,2749,0.0192,0,False,True,0.79,High,Blocked,Summarize confidential merger synergy model across three acquired entities.
+2026-12-11,Support,Customer Success Mgr,Document Summarization,1606,0.0137,29,True,False,0.89,Medium,Masked,Draft callback confirmation message for ticket contact <REDACTED_PHONE>.
+2026-12-10,Finance,Revenue Analyst,Document Summarization,2050,0.0163,27,False,False,0.95,Low,Approved,Build SQL cohort query to compare monthly net dollar retention by tier.
+2026-12-10,Finance,Revenue Analyst,Policy & Compliance Drafting,1106,0.0061,38,False,False,0.77,Low,Approved,Create executive talking points for quarterly SaaS gross margin efficiency.
+2026-12-10,Finance,Senior Accountant,Policy & Compliance Drafting,2513,0.0221,0,False,True,0.75,High,Blocked,Summarize confidential merger synergy model across three acquired entities.
+2026-12-10,Support,Escalation Specialist,Code Generation & Review,2510,0.0212,24,False,False,0.91,Low,Approved,Summarize 12-message ticket thread into clear reproduction steps for Eng.
+2026-12-10,Support,Technical Support Lead,Ticket Triage & Support,713,0.004,21,False,False,0.76,Low,Approved,Categorize weekly support ticket tags into top 5 product friction areas.
+2026-12-10,Support,Customer Success Mgr,Document Summarization,2489,0.016,10,True,False,0.85,Medium,Masked,Draft callback confirmation message for ticket contact <REDACTED_PHONE>.
+2026-12-10,Support,Escalation Specialist,Document Summarization,755,0.0065,0,True,False,0.83,High,Blocked,Draft escalation note for <REDACTED_EMAIL> with PAN <REDACTED_PAN> verification.
+2026-12-10,Sales,Enterprise BDR,Document Summarization,1375,0.0094,26,False,False,0.49,Medium,Flagged,Predict competitor Q1 enterprise churn rate from incomplete call transcript.
+2026-12-10,Sales,Enterprise BDR,Document Summarization,1021,0.0067,16,False,False,0.83,Low,Approved,Translate technical integration checklist into business-value bullet points.
+2026-12-10,Sales,Account Executive,Data & SQL Analysis,1307,0.0087,0,True,False,0.8,High,Blocked,Email proposal draft to <REDACTED_EMAIL> with <REDACTED_CARD> billing ref.
+2026-12-10,Sales,Sales Operations,Customer Outreach & CRM,1225,0.0057,23,True,False,0.86,Medium,Masked,Format call summary notes for prospect reachable at <REDACTED_PHONE>.
+2026-12-09,Finance,FP&A Manager,Policy & Compliance Drafting,922,0.0065,20,False,False,0.86,Low,Approved,Create executive talking points for quarterly SaaS gross margin efficiency.
+2026-12-09,Support,Technical Support Lead,Ticket Triage & Support,2052,0.0169,18,False,False,0.83,Low,Approved,Categorize weekly support ticket tags into top 5 product friction areas.
+2026-12-09,Support,Customer Success Mgr,Document Summarization,610,0.0046,22,True,False,0.91,Medium,Masked,Draft callback confirmation message for ticket contact <REDACTED_PHONE>.
+2026-12-09,Support,Tier-2 Support Engineer,Code Generation & Review,1940,0.016,19,False,False,0.51,Medium,Flagged,Suggest root cause for intermittent race condition from single log line.
+2026-12-09,Sales,Sales Operations,Data & SQL Analysis,501,0.003,19,False,False,0.83,Low,Approved,Rewrite cold outreach sequence to focus on deployment velocity metrics.
+2026-12-09,Engineering,Staff SRE,Data & SQL Analysis,2405,0.0189,31,False,False,0.8,Low,Approved,Convert legacy REST pagination handler to cursor-based pagination.
+2026-12-09,Engineering,Senior Backend Engineer,Document Summarization,3483,0.0257,41,False,False,0.94,Low,Approved,Draft architecture decision record for migrating queue workers to containers.
+2026-12-08,Support,Customer Success Mgr,Code Generation & Review,969,0.0083,34,False,False,0.97,Low,Approved,Create troubleshooting checklist for OAuth callback timeout errors.
+2026-12-08,Sales,Sales Operations,Document Summarization,1993,0.0187,35,False,False,0.77,Low,Approved,Create 3 objection-handling talking points for SOC2 compliance timeline questions.
+2026-12-07,HR,HR Operations,Document Summarization,847,0.0041,33,True,False,0.88,Medium,Masked,Send interview scheduling reminder to candidate phone <REDACTED_PHONE>.
+2026-12-07,HR,Talent Acquisition,Data & SQL Analysis,1656,0.0139,41,False,True,0.77,Medium,Flagged,Draft termination list communication plan for regional restructuring review.
+2026-12-07,Support,Customer Success Mgr,Document Summarization,1558,0.0092,20,True,False,0.86,Medium,Masked,Draft callback confirmation message for ticket contact <REDACTED_PHONE>.
+2026-12-07,Support,Tier-2 Support Engineer,Document Summarization,1983,0.0178,30,False,False,0.78,Low,Approved,Categorize weekly support ticket tags into top 5 product friction areas.
+2026-12-07,Support,Tier-2 Support Engineer,Ticket Triage & Support,1125,0.0063,32,False,False,0.81,Low,Approved,Summarize 12-message ticket thread into clear reproduction steps for Eng.
+2026-12-07,Sales,Enterprise BDR,Data & SQL Analysis,1730,0.0105,26,True,False,0.88,Medium,Masked,Draft renewal follow-up email for <REDACTED_EMAIL> on Q4 license.
+2026-12-07,Sales,Solutions Consultant,Data & SQL Analysis,1278,0.006,18,False,False,0.79,Low,Approved,Rewrite cold outreach sequence to focus on deployment velocity metrics.
+2026-12-07,Sales,Solutions Consultant,Data & SQL Analysis,1592,0.0134,15,False,False,0.94,Low,Approved,Translate technical integration checklist into business-value bullet points.
+2026-12-07,Sales,Sales Operations,Data & SQL Analysis,2309,0.0185,27,False,False,0.8,Low,Approved,Summarize public annual report highlights to personalize enterprise pitch.
+2026-12-07,Engineering,DevOps Lead,Document Summarization,4695,0.0245,47,False,False,0.85,Low,Approved,Write Dockerfile multi-stage build to reduce Node microservice image size.
+2026-12-07,Engineering,Staff SRE,Code Generation & Review,2328,0.0116,0,False,True,0.78,High,Blocked,Review proprietary algorithm weights in internal only Kubernetes kubeconfig manifest.
+2026-12-06,HR,Compensation Analyst,Document Summarization,2875,0.0211,27,True,False,0.82,Medium,Masked,Send interview scheduling reminder to candidate phone <REDACTED_PHONE>.
+2026-12-06,HR,Compensation Analyst,Data & SQL Analysis,2705,0.0142,41,False,False,0.98,Low,Approved,Generate behavioral interview rubric focused on cross-team collaboration.
+2026-12-06,HR,People Partner,Data & SQL Analysis,1164,0.0107,28,False,False,0.78,Low,Approved,Write clear FAQ explaining flexible hybrid work stipend guidelines.
+2026-12-06,Finance,Procurement Lead,Policy & Compliance Drafting,1988,0.0122,22,False,False,0.86,Low,Approved,Build SQL cohort query to compare monthly net dollar retention by tier.
+2026-12-06,Finance,Procurement Lead,Data & SQL Analysis,3115,0.0265,35,True,False,0.87,Medium,Masked,Audit corporate card <REDACTED_CARD> expense anomalies for vendor travel.
+2026-12-06,Support,Tier-2 Support Engineer,Code Generation & Review,2037,0.0188,0,True,False,0.88,High,Blocked,Reply to ticket from <REDACTED_EMAIL> regarding card <REDACTED_CARD> refund.
+2026-12-06,Engineering,DevOps Lead,Code Generation & Review,1272,0.0104,23,False,False,0.95,Low,Approved,Explain Terraform state lock conflict resolution steps for CI runners.
+2026-12-05,Sales,Sales Operations,Data & SQL Analysis,2279,0.0186,0,False,True,0.73,High,Blocked,Summarize confidential acquisition talk notes for enterprise prospect bundle.
+2026-12-05,Sales,Enterprise BDR,Data & SQL Analysis,1856,0.0094,10,False,False,0.85,Low,Approved,Rewrite cold outreach sequence to focus on deployment velocity metrics.
+2026-12-05,Sales,Solutions Consultant,Document Summarization,2234,0.0105,18,True,False,0.83,Medium,Masked,Draft renewal follow-up email for <REDACTED_EMAIL> on Q4 license.
+2026-12-05,Engineering,Frontend Developer,Code Generation & Review,4128,0.0233,21,False,False,0.95,Low,Approved,Convert legacy REST pagination handler to cursor-based pagination.
+2026-12-04,Support,Tier-2 Support Engineer,Code Generation & Review,1258,0.007,16,False,False,0.83,Low,Approved,Summarize 12-message ticket thread into clear reproduction steps for Eng.
+2026-12-04,Sales,Enterprise BDR,Customer Outreach & CRM,689,0.0065,17,True,False,0.79,Medium,Masked,Format call summary notes for prospect reachable at <REDACTED_PHONE>.
+2026-12-04,Sales,Sales Operations,Customer Outreach & CRM,1844,0.0163,18,False,True,0.81,Medium,Flagged,Clean up internal only pricing floor matrix for APAC enterprise prospects.
+2026-12-04,Engineering,DevOps Lead,Data & SQL Analysis,4491,0.0405,43,False,False,0.52,Medium,Flagged,Explain undocumented legacy auth token fallback behavior without source docs.
+2026-12-04,Engineering,Frontend Developer,Code Generation & Review,3534,0.0199,21,False,False,0.78,Low,Approved,Refactor async retry middleware in TypeScript to support exponential backoff.
+2026-12-03,Finance,Procurement Lead,Data & SQL Analysis,1310,0.0113,22,False,False,0.52,Medium,Flagged,Estimate unhedged FX impact on Q1 EBITDA using partial ledger snapshot.
+2026-12-03,Finance,Revenue Analyst,Policy & Compliance Drafting,1411,0.0069,31,False,True,0.79,Medium,Flagged,Reconcile unreleased earnings and Q4 revenue forecast for board deck review.
+2026-12-03,Support,Tier-2 Support Engineer,Code Generation & Review,1735,0.013,31,False,False,0.78,Low,Approved,Summarize 12-message ticket thread into clear reproduction steps for Eng.
+2026-12-03,Engineering,Frontend Developer,Data & SQL Analysis,2090,0.012,0,False,True,0.73,High,Blocked,Review proprietary algorithm weights in internal only Kubernetes kubeconfig manifest.
+2026-12-02,HR,Talent Acquisition,Policy & Compliance Drafting,2266,0.0179,33,False,True,0.86,Medium,Flagged,Analyze Q4 salary band adjustments and payroll variance for Engineering.
+2026-12-02,Sales,Account Executive,Document Summarization,1872,0.0161,12,False,False,0.91,Low,Approved,Rewrite cold outreach sequence to focus on deployment velocity metrics.
+2026-12-02,Engineering,Data Engineer,Code Generation & Review,4161,0.0247,47,False,False,0.82,Low,Approved,Summarize incident postmortem timeline for latency spike in EU-West cluster.
+2026-12-01,HR,People Partner,Document Summarization,2328,0.0114,34,False,False,0.83,Low,Approved,Summarize anonymized engagement survey themes into leadership action items.
+2026-12-01,HR,People Partner,Document Summarization,2779,0.0239,22,False,False,0.83,Low,Approved,Write clear FAQ explaining flexible hybrid work stipend guidelines.
+2026-12-01,Finance,Senior Accountant,Policy & Compliance Drafting,1716,0.0125,17,False,False,0.78,Low,Approved,Explain ASC 606 multi-element revenue recognition criteria with generic examples.
+2026-12-01,Support,Escalation Specialist,Code Generation & Review,1392,0.0111,0,True,False,0.86,High,Blocked,Reply to ticket from <REDACTED_EMAIL> regarding card <REDACTED_CARD> refund.
+2026-12-01,Engineering,Frontend Developer,Document Summarization,2887,0.0157,44,False,False,0.81,Low,Approved,Write Dockerfile multi-stage build to reduce Node microservice image size.
+2026-12-01,Engineering,DevOps Lead,Document Summarization,4009,0.0266,55,True,False,0.84,Medium,Masked,Draft migration script referencing contact <REDACTED_EMAIL> for webhook testing.
+2026-11-30,HR,HR Operations,Policy & Compliance Drafting,888,0.0075,0,True,False,0.91,High,Blocked,Verify PAN <REDACTED_PAN> and candidate email <REDACTED_EMAIL> for offer letter.
+2026-11-30,Support,Tier-2 Support Engineer,Document Summarization,2017,0.0142,0,True,False,0.82,High,Blocked,Draft escalation note for <REDACTED_EMAIL> with PAN <REDACTED_PAN> verification.
+2026-11-30,Sales,Solutions Consultant,Customer Outreach & CRM,1799,0.0161,34,False,False,0.91,Low,Approved,Build structured discovery agenda for VP of Infrastructure intro meeting.
+2026-11-30,Sales,Solutions Consultant,Customer Outreach & CRM,2402,0.0175,11,False,False,0.94,Low,Approved,Create 3 objection-handling talking points for SOC2 compliance timeline questions.
+2026-11-30,Sales,Solutions Consultant,Customer Outreach & CRM,2385,0.0144,21,False,False,0.47,Medium,Flagged,Predict competitor Q1 enterprise churn rate from incomplete call transcript.
+2026-11-30,Sales,Sales Operations,Document Summarization,1904,0.0151,16,False,False,0.89,Low,Approved,Summarize public annual report highlights to personalize enterprise pitch.
+2026-11-30,Engineering,Data Engineer,Data & SQL Analysis,4488,0.0353,21,False,False,0.85,Low,Approved,Summarize incident postmortem timeline for latency spike in EU-West cluster.
+2026-11-30,Engineering,Frontend Developer,Data & SQL Analysis,2152,0.0114,45,True,False,0.86,Medium,Masked,Generate regex parser for webhook payload from <REDACTED_PHONE> staging test event.
+2026-11-30,Engineering,Staff SRE,Data & SQL Analysis,3938,0.0283,47,False,False,0.94,Low,Approved,Draft architecture decision record for migrating queue workers to containers.
+2026-11-29,Finance,FP&A Manager,Document Summarization,805,0.0045,0,True,False,0.9,High,Blocked,Verify vendor tax PAN <REDACTED_PAN> and remittance contact <REDACTED_EMAIL>.
+2026-11-29,Finance,FP&A Manager,Data & SQL Analysis,3031,0.0203,23,False,False,0.89,Low,Approved,Explain ASC 606 multi-element revenue recognition criteria with generic examples.
+2026-11-29,Support,Technical Support Lead,Ticket Triage & Support,1754,0.013,31,False,False,0.91,Low,Approved,Categorize weekly support ticket tags into top 5 product friction areas.
+2026-11-29,Support,Technical Support Lead,Document Summarization,2052,0.0095,20,False,False,0.93,Low,Approved,Summarize 12-message ticket thread into clear reproduction steps for Eng.
+2026-11-29,Support,Tier-2 Support Engineer,Ticket Triage & Support,583,0.0031,29,False,False,0.8,Low,Approved,Summarize 12-message ticket thread into clear reproduction steps for Eng.
+2026-11-29,Sales,Sales Operations,Document Summarization,1739,0.0164,0,False,True,0.74,High,Blocked,Summarize confidential acquisition talk notes for enterprise prospect bundle.
+2026-11-29,Engineering,Data Engineer,Document Summarization,3164,0.0296,18,False,False,0.77,Low,Approved,Generate unit tests for rate-limiter token bucket edge cases.
+2026-11-29,Engineering,Frontend Developer,Code Generation & Review,3201,0.0186,0,False,True,0.75,High,Blocked,Review proprietary algorithm weights in internal only Kubernetes kubeconfig manifest.
+2026-11-29,Engineering,Senior Backend Engineer,Document Summarization,1276,0.0113,0,False,True,0.76,High,Blocked,Review proprietary algorithm weights in internal only Kubernetes kubeconfig manifest.
+2026-11-28,HR,Compensation Analyst,Data & SQL Analysis,2261,0.0213,26,False,False,0.92,Low,Approved,Write clear FAQ explaining flexible hybrid work stipend guidelines.
+2026-11-28,Finance,Revenue Analyst,Policy & Compliance Drafting,2710,0.024,17,False,False,0.9,Low,Approved,Draft vendor SaaS renewal negotiation checklist for annual procurement review.
+2026-11-28,Sales,Enterprise BDR,Customer Outreach & CRM,921,0.0077,21,False,False,0.81,Low,Approved,Translate technical integration checklist into business-value bullet points.
+2026-11-28,Engineering,Staff SRE,Code Generation & Review,3009,0.0159,51,False,False,0.89,Low,Approved,Refactor async retry middleware in TypeScript to support exponential backoff.
+2026-11-28,Engineering,Staff SRE,Code Generation & Review,3690,0.0206,49,True,False,0.82,Medium,Masked,Draft migration script referencing contact <REDACTED_EMAIL> for webhook testing.
+2026-11-28,Engineering,Senior Backend Engineer,Code Generation & Review,2679,0.0172,22,False,False,0.93,Low,Approved,Optimize PostgreSQL window function query for daily active tenant metrics.
+2026-11-28,Engineering,Staff SRE,Data & SQL Analysis,4690,0.0417,0,True,True,0.78,High,Blocked,Parse error logs containing user email <REDACTED_EMAIL> and root password.
+2026-11-27,Finance,Procurement Lead,Document Summarization,833,0.0049,21,False,False,0.86,Low,Approved,Create executive talking points for quarterly SaaS gross margin efficiency.
+2026-11-27,Support,Tier-2 Support Engineer,Code Generation & Review,2391,0.0114,15,False,False,0.48,Medium,Flagged,Suggest root cause for intermittent race condition from single log line.
+2026-11-27,Engineering,Staff SRE,Document Summarization,1385,0.0121,0,False,True,0.74,High,Blocked,Review proprietary algorithm weights in internal only Kubernetes kubeconfig manifest.
